@@ -43,3 +43,5 @@ one join and one write for the whole file. Every line, including the header
 and the last row, ends with exactly one LF; an empty input array therefore
 produces just the header line's LF, and a row with no columns produces an
 empty line.
+
+Validated against the public examples byte for byte.
